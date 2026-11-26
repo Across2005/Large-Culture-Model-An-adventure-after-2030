@@ -1,21 +1,40 @@
-MIT License
+Custom Proprietary License / 自定义专有许可
 
 Copyright (c) 2026 Across2005
+Effective date: 2026-11-27 / 生效日期：2026-11-27
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+English
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Scope. This license applies to the original code, documentation, data curation, reference selection and arrangement, and other content in this repository, excluding third-party materials identified below.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Limited permission. You may view the repository publicly and cite it in academic work. No other permission is granted. Without prior written permission from the copyright holder, you may not copy, reproduce, modify, adapt, translate, distribute, publish, sublicense, sell, or use the repository content, in whole or in part, for any commercial or non-commercial purpose.
+
+3. Written exceptions. Any exception must be granted in writing by the copyright holder and must state its scope, duration, attribution requirements, and redistribution conditions. A request does not itself grant permission.
+
+4. Platform terms. GitHub platform features remain governed by GitHub's terms of service. This license does not grant any right to reuse repository content beyond the limited permission in Section 2.
+
+5. Historical MIT versions. Versions of this repository published before the effective date, including commit 2e36076 and earlier, were released under the MIT License. The rights granted by those historical MIT releases are not revoked retroactively. The complete historical license is preserved in LICENSES/MIT.txt.
+
+6. Third-party materials. Third-party publications, abstracts, datasets, software, trademarks, and metadata remain subject to their respective rights and terms. This repository does not include third-party abstracts or full-text PDFs. Citation or metadata inclusion does not grant any right to reproduce or redistribute the underlying third-party work.
+
+7. Disclaimer. THE REPOSITORY CONTENT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE REPOSITORY CONTENT.
+
+中文
+
+一、适用范围。本许可适用于本仓库中的原创代码、文档、数据整理、文献选择与编排，以及下文排除的第三方材料之外的其他内容。
+
+二、有限许可。允许公开浏览本仓库，并在学术作品中引用本仓库。除上述许可外，不授予其他权利。未经权利人书面许可，不得以商业或非商业目的复制、转载、修改、改编、翻译、分发、出版、再许可、销售或使用本仓库内容的全部或部分。
+
+三、书面例外。任何例外均须由权利人书面授予，并明确范围、期限、署名要求与再分发条件。提出请求本身不构成许可。
+
+四、平台条款。GitHub 平台功能受 GitHub 服务条款约束。本许可不授予超出第二条有限许可范围的内容再使用权。
+
+五、历史 MIT 版本。生效日期之前发布的仓库版本，包括提交 2e36076 及更早版本，曾依 MIT 许可发布。历史 MIT 版本已经授予的权利不追溯撤销。完整历史许可保存于 LICENSES/MIT.txt。
+
+六、第三方材料。第三方出版物、摘要、数据集、软件、商标与元数据仍受各自权利和条款约束。本仓库不收录第三方摘要或全文 PDF。列入引用或元数据不授予复制、再分发第三方作品的权利。
+
+七、免责声明。本仓库内容按“原样”提供，不附任何明示或默示担保，包括但不限于适销性、特定用途适用性与不侵权担保。任何因使用或无法使用本仓库内容而引起的索赔、损害或其他责任，权利人均不承担责任。
+
+Language precedence / 语言优先顺序
+
+If the English and Chinese texts conflict, the Chinese text controls for interpretation of this license. / 如英文与中文文本冲突，以中文文本为准。
