@@ -2,6 +2,8 @@
 
 本仓库收录《大文化模型研究》及相关思考所征引的参考文献，按学科归属分类，提供两版著录格式：国际 APA（第七版，全英文）与中国 GB/T 7714—2015。 / References of the Large Culture Model research, categorized by discipline, in APA 7th (English) and GB/T 7714-2015.
 
+**论文成果 / Published paper** — 郑越. 从纸机器到大语言模型——对马克思机器论结构内核的再思考[J]. 哲学进展, 2026, 15(12): 1-8. DOI: https://doi.org/10.12677/acpp.2026.1512538
+
 ## 核心参考 / Core Reference
 
 **核心参考（首位）** — *Inference Engineering*，Philip Kiely 著，**Baseten 公司**（Baseten Books）2026-02-23 发布的开放传播专著，256 页免费获取，非商业出版社正式出版。 / Core reference, published by Baseten (corporate imprint), open dissemination, free of charge.
