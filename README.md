@@ -2100,6 +2100,6 @@
 
 本仓库自 2026-12-16 起的版本采用 [MIT License](LICENSE)，版权 © 2026 Across2005。 / Versions of this repository from 2026-12-16 onward are licensed under the [MIT License](LICENSE), copyright © 2026 Across2005.
 
-许可沿革 / License history：2026-11-21 起的最初版本依 MIT 发布（历史文本见 [LICENSES/MIT.txt](LICENSES/MIT.txt)）；2026-11-27 至 2026-12-15 期间曾采用自定义专有许可（全文存档于 [LICENSES/Custom-Proprietary-2026-11-27.txt](LICENSES/Custom-Proprietary-2026-11-27.txt)），该期间已授予的权利不追溯撤销；现统一改回 MIT。 / The initial releases (from 2026-11-21) were MIT-licensed; from 2026-11-27 to 2026-12-15 the repository was under a custom proprietary license (archived in full); rights already granted in that period are not retroactively revoked; the repository is now relicensed under MIT.
+许可沿革 / License history：2026-11-21 起的最初版本依 MIT 发布（历史文本见 [LICENSES/MIT.txt](LICENSES/MIT.txt)）；2026-11-27 起至本次 2026-12-16 变更生效前曾采用自定义专有许可（全文存档于 [LICENSES/Custom-Proprietary-2026-11-27.txt](LICENSES/Custom-Proprietary-2026-11-27.txt)），该期间已授予的权利不追溯撤销；现统一改回 MIT。 / The initial releases (from 2026-11-21) were MIT-licensed; from 2026-11-27 until this 2026-12-16 change the repository was under a custom proprietary license (archived in full); rights already granted in that period are not retroactively revoked; the repository is now relicensed under MIT.
 
 MIT 许可仅覆盖本仓库的原创内容；第三方文献、摘要与元数据仍受各自权利约束。 / The MIT license covers the original content of this repository only; third-party works, abstracts and metadata retain their respective rights.
