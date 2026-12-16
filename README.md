@@ -4,6 +4,8 @@
 
 **论文成果 / Published paper** — 郑越. 从纸机器到大语言模型——对马克思机器论结构内核的再思考[J]. 哲学进展, 2026, 15(12): 1-8. DOI: https://doi.org/10.12677/acpp.2026.1512538
 
+**全书文稿 / Full manuscript** — 《大文化模型研究——技术哲学与人工智能科学的交叉考察》通读版（重写稿·全书论证升级版，2026-12-16），见根目录 [大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf](./大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf)。 / The read-through edition of the book manuscript (rewritten draft with upgraded whole-book argumentation, 2026-12-16) is included as a PDF at the repository root.
+
 ## 核心参考 / Core Reference
 
 **核心参考（首位）** — *Inference Engineering*，Philip Kiely 著，**Baseten 公司**（Baseten Books）2026-02-23 发布的开放传播专著，256 页免费获取，非商业出版社正式出版。 / Core reference, published by Baseten (corporate imprint), open dissemination, free of charge.
@@ -2094,6 +2096,10 @@
 
 <!-- END EXPANDED REFERENCES -->
 
-## 专有许可 / Proprietary License
+## MIT 许可 / MIT License
 
-本仓库当前版本采用 [Custom Proprietary License](LICENSE)，版权 © 2026 Across2005，自 2026-11-27 起生效。允许公开浏览与学术引用；未经权利人书面许可，不得复制、修改、分发或商业使用。历史版本曾依 MIT 发布，已授予的权利不追溯撤销，完整文本见 [LICENSES/MIT.txt](LICENSES/MIT.txt)。第三方文献与元数据仍受各自权利约束。 / The current version is licensed under the [Custom Proprietary License](LICENSE), effective 2026-11-27. Public viewing and academic citation are permitted; copying, modification, distribution, and commercial use require prior written permission. Historical MIT releases remain governed by their original license; see [LICENSES/MIT.txt](LICENSES/MIT.txt). Third-party works and metadata retain their respective rights.
+本仓库自 2026-12-16 起的版本采用 [MIT License](LICENSE)，版权 © 2026 Across2005。 / Versions of this repository from 2026-12-16 onward are licensed under the [MIT License](LICENSE), copyright © 2026 Across2005.
+
+许可沿革 / License history：2026-11-21 起的最初版本依 MIT 发布（历史文本见 [LICENSES/MIT.txt](LICENSES/MIT.txt)）；2026-11-27 至 2026-12-15 期间曾采用自定义专有许可（全文存档于 [LICENSES/Custom-Proprietary-2026-11-27.txt](LICENSES/Custom-Proprietary-2026-11-27.txt)），该期间已授予的权利不追溯撤销；现统一改回 MIT。 / The initial releases (from 2026-11-21) were MIT-licensed; from 2026-11-27 to 2026-12-15 the repository was under a custom proprietary license (archived in full); rights already granted in that period are not retroactively revoked; the repository is now relicensed under MIT.
+
+MIT 许可仅覆盖本仓库的原创内容；第三方文献、摘要与元数据仍受各自权利约束。 / The MIT license covers the original content of this repository only; third-party works, abstracts and metadata retain their respective rights.
