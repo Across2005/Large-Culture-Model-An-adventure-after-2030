@@ -14,7 +14,7 @@ identifiers:
     description: "Book preprint on Zenodo (v1, 2026-12-16) / 本书 Zenodo 预印本"
   - type: doi
     value: 10.12451/202609.03147
-    description: "Related preprint on PSSXiv: 语言机器的对象化谱系 (PSSXiv:202609.03147) / 哲社预印本关联论文"
+    description: "Related preprint on PSSXiv: 语言机器的对象化谱系：从纸机器到生成式人工智能——延展心灵论题在语言机器谱系中的承接 (PSSXiv:202609.03147) / 哲社预印本关联论文"
   - type: doi
     value: 10.12677/acpp.2026.1512538
     description: "Published paper: 从纸机器到大语言模型——对马克思机器论结构内核的再思考, 哲学进展 15(12): 1-8 / 已发表论文"

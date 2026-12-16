@@ -28,7 +28,7 @@
 ## 成果与存档 / Outputs & Archive
 
 - **本书预印本 / Book preprint (Zenodo)**：《大文化模型研究——技术哲学与人工智能科学的交叉考察》，v1，2026-12-16，Publication/Preprint，MIT。DOI: [10.5281/zenodo.25266208](https://doi.org/10.5281/zenodo.25266208)；记录页 / record: <https://zenodo.org/records/25266208>。
-- **关联预印本 / Related preprint (PSSXiv 哲社预印本)**：郑越《语言机器的对象化谱系》，PSSXiv:202609.03147。DOI: [10.12451/202609.03147](https://doi.org/10.12451/202609.03147)；平台页 / platform: <https://zsyyb.cn/abs/202609.03147>。
+- **关联预印本 / Related preprint (PSSXiv 哲社预印本)**：郑越《语言机器的对象化谱系：从纸机器到生成式人工智能——延展心灵论题在语言机器谱系中的承接》，PSSXiv:202609.03147。DOI: [10.12451/202609.03147](https://doi.org/10.12451/202609.03147)；平台页 / platform: <https://zsyyb.cn/abs/202609.03147>。
 - **已发表论文 / Published paper**：郑越. 从纸机器到大语言模型——对马克思机器论结构内核的再思考[J]. 哲学进展, 2026, 15(12): 1-8. DOI: [10.12677/acpp.2026.1512538](https://doi.org/10.12677/acpp.2026.1512538)。
 - **全书文稿 / Full manuscript**：根目录 [大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf](./大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf)（307 页 / 307 pp.）。 / The read-through edition (rewritten draft with upgraded whole-book argumentation) as a 307-page PDF at the repository root.
 - **引用 / Cite**：见 [CITATION.cff](CITATION.cff)。 / See [CITATION.cff](CITATION.cff).
