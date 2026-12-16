@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. / 如使用本成果，请按如下引用。"
+title: "大文化模型研究——技术哲学与人工智能科学的交叉考察 / Large Culture Model Research: A Cross-Disciplinary Inquiry between Philosophy of Technology and AI Science"
+type: book
+authors:
+  - family-names: Zheng
+    given-names: Yue
+    orcid: "https://orcid.org/0009-0001-6730-0935"
+    affiliation: "School of Foreign Languages, Civil Aviation University of China / 中国民航大学外国语学院"
+    email: across2005@163.com
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25266208
+    description: "Book preprint on Zenodo (v1, 2026-12-16) / 本书 Zenodo 预印本"
+  - type: doi
+    value: 10.12451/202609.03147
+    description: "Related preprint on PSSXiv: 语言机器的对象化谱系 (PSSXiv:202609.03147) / 哲社预印本关联论文"
+  - type: doi
+    value: 10.12677/acpp.2026.1512538
+    description: "Published paper: 从纸机器到大语言模型——对马克思机器论结构内核的再思考, 哲学进展 15(12): 1-8 / 已发表论文"
+repository-code: "https://github.com/Across2005/Large-Culture-Model-An-adventure-after-2030"
+url: "https://zenodo.org/records/25266208"
+license: MIT
+date-released: "2026-12-16"
+keywords:
+  - 大文化模型 / Large Culture Model
+  - 技术哲学 / philosophy of technology
+  - 人工智能 / artificial intelligence
+  - 语言哲学 / philosophy of language
+  - STS

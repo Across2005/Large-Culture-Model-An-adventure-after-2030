@@ -1,10 +1,38 @@
 # Large Culture Model: An Adventure after 2030
+# 大文化模型研究——技术哲学与人工智能科学的交叉考察
 
-本仓库收录《大文化模型研究》及相关思考所征引的参考文献，按学科归属分类，提供两版著录格式：国际 APA（第七版，全英文）与中国 GB/T 7714—2015。 / References of the Large Culture Model research, categorized by discipline, in APA 7th (English) and GB/T 7714-2015.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25266208.svg)](https://doi.org/10.5281/zenodo.25266208)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**论文成果 / Published paper** — 郑越. 从纸机器到大语言模型——对马克思机器论结构内核的再思考[J]. 哲学进展, 2026, 15(12): 1-8. DOI: https://doi.org/10.12677/acpp.2026.1512538
+> AGI 之后，是大文化模型。 / After AGI comes the Large Culture Model.
 
-**全书文稿 / Full manuscript** — 《大文化模型研究——技术哲学与人工智能科学的交叉考察》通读版（重写稿·全书论证升级版，2026-12-16），见根目录 [大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf](./大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf)。 / The read-through edition of the book manuscript (rewritten draft with upgraded whole-book argumentation, 2026-12-16) is included as a PDF at the repository root.
+本仓库是学术专著《大文化模型研究——技术哲学与人工智能科学的交叉考察》的开放研究仓库：收录全书文稿、附录实验，以及按学科归属分类、以国际 APA（第七版）与中国 GB/T 7714—2015 双格式著录的参考文献。 / This repository is the open research companion to the monograph *Large Culture Model Research: A Cross-Disciplinary Inquiry between Philosophy of Technology and AI Science*, holding the full manuscript, appendix experiments, and discipline-classified references in APA 7th and GB/T 7714-2015.
+
+## 作者 / Author
+
+郑越（Yue Zheng），**独作兼通讯作者** / **sole author and corresponding author**。ORCID: [0009-0001-6730-0935](https://orcid.org/0009-0001-6730-0935)。单位 / Affiliation: 中国民航大学外国语学院 / School of Foreign Languages, Civil Aviation University of China。联系 / Contact: across2005@163.com。
+
+## 著作关键内容 / Key Content
+
+- **结构 / Structure**：导论（ch1）＋四编（ch2–35）＋余论（ch36）＋附录实验（ch37–43）＋术语表（44）／索引（45）／参考文献（46）。 / Introduction (ch1) + four parts (ch2–35) + coda (ch36) + appendix experiments (ch37–43) + glossary (44) / index (45) / references (46).
+- **核心论点 / Core thesis**：提出“大文化模型”作为继大语言模型之后、面向文化整体建模的研究纲领。语言无需以意图为中介，作为社会结构而存在的语言本身即构成客观的影响因素，直接或间接塑造信念与认知模式；道德、正义、伦理等社会现实由制度性语言构建。 / Proposes the "Large Culture Model" as a research programme for modelling culture as a whole beyond large language models. Language needs no intention as intermediary: language existing as social structure is itself an objective constitutive factor shaping belief and cognition; moral, justice and ethical realities are constructed by institutional language.
+- **四编脉络 / Four parts**：智能的技术谱系 → 语言与文化的模型化 → 大文化模型的构成机制 → 社会—认识论后果。 / Genealogy of machine intelligence → modelling of language and culture → constitution of the Large Culture Model → socio-epistemic consequences.
+- **方法 / Method**：技术哲学（STS、马克思机器论、媒介考古）与人工智能科学（推理工程、量化、MoE、对齐）交叉考察；附录给出可复现的实验与计算示例。 / A cross-inquiry of philosophy of technology (STS, Marx's fragment on machines, media archaeology) with AI science (inference engineering, quantization, MoE, alignment); reproducible experiments and computational examples in the appendices.
+
+## 参考文献领域与时间跨度 / Reference Domains & Time Span
+
+- **规模 / Scale**：核心文献 272 条（8 学科）＋扩展候选 716 条（9 学科，元数据级）。 / 272 core entries (8 disciplines) + 716 extended candidates (9 disciplines, metadata-level).
+- **学科 / Disciplines**：哲学·技术哲学与 STS；文化研究与传媒；马克思主义与政治经济学；心灵认知与科学哲学；语言学与符号学；数学·概率与优化；推理系统与工程；机器学习与人工智能（扩展另含复杂系统与多智能体等）。 / Philosophy of technology & STS; cultural & media studies; Marxism & political economy; mind/cognition & philosophy of science; linguistics & semiotics; mathematics/probability/optimization; inference systems & engineering; ML & AI (extended adds complex systems & multi-agent studies, etc.).
+- **时间跨度 / Time span**：著录年份 1936（Turing）–2026；其中机器学习／人工智能文献约八成集中于 2017–2026。 / Imprint years 1936 (Turing)–2026; about 80% of ML/AI entries concentrate in 2017–2026.
+
+## 成果与存档 / Outputs & Archive
+
+- **本书预印本 / Book preprint (Zenodo)**：《大文化模型研究——技术哲学与人工智能科学的交叉考察》，v1，2026-12-16，Publication/Preprint，MIT。DOI: [10.5281/zenodo.25266208](https://doi.org/10.5281/zenodo.25266208)；记录页 / record: <https://zenodo.org/records/25266208>。
+- **关联预印本 / Related preprint (PSSXiv 哲社预印本)**：郑越《语言机器的对象化谱系》，PSSXiv:202609.03147。DOI: [10.12451/202609.03147](https://doi.org/10.12451/202609.03147)；平台页 / platform: <https://zsyyb.cn/abs/202609.03147>。
+- **已发表论文 / Published paper**：郑越. 从纸机器到大语言模型——对马克思机器论结构内核的再思考[J]. 哲学进展, 2026, 15(12): 1-8. DOI: [10.12677/acpp.2026.1512538](https://doi.org/10.12677/acpp.2026.1512538)。
+- **全书文稿 / Full manuscript**：根目录 [大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf](./大文化模型研究-通读版-重写稿-全书论证升级版-20261216.pdf)（307 页 / 307 pp.）。 / The read-through edition (rewritten draft with upgraded whole-book argumentation) as a 307-page PDF at the repository root.
+- **引用 / Cite**：见 [CITATION.cff](CITATION.cff)。 / See [CITATION.cff](CITATION.cff).
+- **仓库 / Repository**：<https://github.com/Across2005/Large-Culture-Model-An-adventure-after-2030>。
 
 ## 核心参考 / Core Reference
 
