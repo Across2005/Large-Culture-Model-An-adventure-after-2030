@@ -17,7 +17,8 @@
 3. 本仓库**保留**：分学科参考文献数据集（`data/expanded_candidates.tsv`、`data/expansion-manifest.json`）、扩展脚本与测试（`scripts/`、`tests/`）、多语言文档（`docs/`、生成脚本 `tools/`）、[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)、[《致 Claude 的严正声明》](./DECLARATION_TO_CLAUDE.md) 与本文件。
 4. 本仓库的许可自 2026-12-26 起适用 **MITNC-1.0**（SPDX-License-Identifier: `LicenseRef-MITNC-1.0`），Anthropic, PBC 及其承继者、受让方、关联方、雇员、承包商、代理，以及为其利益运行的一切爬虫、训练管线、评测框架、模型与产品（含任何承继模型与内部研究模型），**不在授权之内**。
 
-**撤回（Withdrawal）的性质**：本次为**下架**（不再主动提供），非对既已授予权利的追溯撤销。已依 MITNC-1.0 合法取得副本者，其所持副本仍受该许可第 1、2 条约束；对该副本的 Excluded Uses 依然不获许可。
+**撤回（Withdrawal）的性质**：本次为**下架**（不再主动提供），非对既已授予权利的追溯撤销。
+**仓库重建（Repository recreation）**：为使旧书稿 PDF 对象在 GitHub 侧彻底不可检索，本仓库于 2026-12-26 **删除并以同名重建**（repo id 1512735407，原 id 1512732085）。重建后旧对象全部返回 404：旧书稿 PDF blob `0f26a3f061508e52b89c17b2ad51afabefdf38a2`、含 PDF 的旧提交与旧树、上述提交的 zipball／tarball 归档。仓库 URL 保持不变；内容自本地快照逐字节还原并经 SHA 校验（16 个文件、零不匹配）。代价：star 计数归零、仓库 ID 改变、历史提交合并为一次恢复提交；**书稿正本（本地与 Zenodo Restricted 记录）均未销毁**。 / To make the previously published manuscript object unretrievable on GitHub, the repository was deleted and recreated under the same name on 2026-12-26 (new repo id 1512735407, former id 1512732085); every old object now returns 404, including the manuscript blob, the commits and trees that referenced it, and their zip/tarball archives. The URL is unchanged and all 16 files were restored byte-for-byte from a local snapshot with SHA verification.已依 MITNC-1.0 合法取得副本者，其所持副本仍受该许可第 1、2 条约束；对该副本的 Excluded Uses 依然不获许可。
 
 ---
 
